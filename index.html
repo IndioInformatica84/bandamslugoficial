@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5845970692343669"
+     crossorigin="anonymous"></script>
+    <link rel="shortcut icon" href="favi.jpg" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metal Slug Rock Band | Oficial</title>
+    <style>
+        :root {
+            --metal-silver: linear-gradient(180deg, #ffffff 0%, #999 45%, #444 50%, #888 55%, #eee 100%);
+            --deep-black: #050505;
+            --accent-orange: #ff4500;
+        }
+
+        body {
+            background-color: var(--deep-black);
+            color: #ffffff;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            margin: 0;
+            padding-bottom: 20px;
+            overflow-x: hidden;
+            background-image: 
+                radial-gradient(1px 1px at 20px 30px, #fff, rgba(0,0,0,0)),
+                radial-gradient(1px 1px at 40px 70px, #fff, rgba(0,0,0,0)),
+                radial-gradient(2px 2px at 50px 160px, #ddd, rgba(0,0,0,0)),
+                radial-gradient(circle at center, #151515 0%, #050505 100%);
+            background-repeat: repeat;
+            background-size: 200px 200px, 150px 150px, 300px 300px, 100% 100%;
+            animation: silverDust 10s linear infinite;
+        }
+
+        @keyframes silverDust {
+            from { background-position: 0 0, 0 0, 0 0, 0 0; }
+            to { background-position: 200px 400px, 150px 300px, 300px 600px, 0 0; }
+        }
+
+        /* --- HOLOFOTES --- */
+        .stage-lights {
+            position: fixed;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none;
+            z-index: 999;
+            display: flex;
+            justify-content: space-around;
+            mix-blend-mode: screen;
+        }
+
+        .light {
+            width: 10px; height: 150vh; opacity: 0.2; filter: blur(40px);
+            transform-origin: top;
+            animation: lightSwing 5s infinite ease-in-out alternate;
+        }
+
+        .l-red { background: #ff0000; box-shadow: 0 0 100px 50px #ff0000; animation-delay: 0s; }
+        .l-blue { background: #0000ff; box-shadow: 0 0 100px 50px #0000ff; animation-delay: -1.2s; }
+        .l-green { background: #00ff00; box-shadow: 0 0 100px 50px #00ff00; animation-delay: -2.5s; }
+        .l-purple { background: #9400d3; box-shadow: 0 0 100px 50px #9400d3; animation-delay: -3.8s; }
+
+        @keyframes lightSwing {
+            from { transform: rotate(-20deg) scaleY(1.2); }
+            to { transform: rotate(20deg) scaleY(1.2); }
+        }
+
+        /* --- CABEÇALHO --- */
+        header {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            padding: 30px 15px;
+            border-bottom: 2px solid var(--accent-orange);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .metal-title {
+            font-size: clamp(2.2rem, 8vw, 4.5rem);
+            font-weight: 900;
+            text-transform: uppercase;
+            background: linear-gradient(110deg, #777 10%, #fff 45%, #fff 55%, #777 90%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            filter: drop-shadow(0 0 10px rgba(255,255,255,0.4));
+            margin: 0;
+            animation: shine-metal 2s linear infinite;
+            line-height: 1.1;
+        }
+
+        header p {
+            margin: 10px 0 0 0;
+            color: #aaa;
+            letter-spacing: 2px;
+            font-size: clamp(0.7rem, 3vw, 0.9rem);
+        }
+
+        @keyframes shine-metal { to { background-position: 200% center; } }
+
+        /* --- GALERIA RESPONSIVA --- */
+        .star-gallery {
+            position: relative;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 15px;
+            padding: 20px;
+            max-width: 1200px; 
+            margin: 20px auto;
+            z-index: 5;
+        }
+
+        .star-item {
+            aspect-ratio: 1 / 1;
+            background: var(--metal-silver);
+            border-radius: 8px; 
+            padding: 4px; 
+            transition: 0.4s ease; 
+            cursor: pointer;
+            box-shadow: 0 0 15px rgba(255, 255, 255, 0.1);
+            overflow: hidden;
+        }
+
+        .star-item img { width: 100%; height: 100%; object-fit: cover; border-radius: 4px; }
+        .star-item:hover { transform: scale(1.05); z-index: 10; box-shadow: 0 0 25px var(--accent-orange); }
+
+        /* --- CONFIGURAÇÃO DESKTOP (EFEITOS ORIGINAIS) --- */
+        @media (min-width: 1024px) {
+            .star-gallery { 
+                height: 750px; 
+                display: block; 
+                margin: 50px auto;
+            }
+            
+            .star-item { 
+                position: absolute; 
+                width: 250px; 
+                height: 250px; 
+                animation: horizontalSpin 8s infinite linear; 
+            }
+            
+            .pos1 { top: 0%; left: 50%; margin-left: -125px; }
+            .pos2 { top: 30%; right: 5%; }
+            .pos3 { bottom: 5%; right: 15%; }
+            .pos4 { bottom: 5%; left: 15%; }
+            .pos5 { top: 30%; left: 5%; }
+
+            .pos-center { 
+                top: 50%; left: 50%; width: 350px; height: 350px; z-index: 10; 
+                animation: centerSpin 12s infinite linear; 
+            }
+
+            @keyframes horizontalSpin {
+                0% { transform: perspective(1000px) rotateY(0deg); }
+                100% { transform: perspective(1000px) rotateY(360deg); }
+            }
+
+            @keyframes centerSpin { 
+                0% { transform: translate(-50%, -50%) perspective(1000px) rotateY(0deg); } 
+                100% { transform: translate(-50%, -50%) perspective(1000px) rotateY(360deg); } 
+            }
+
+            .star-item:hover { animation-play-state: paused; transform: scale(1.1) rotateY(0deg); }
+            .pos-center:hover { transform: translate(-50%, -50%) scale(1.1) rotateY(0deg); }
+        }
+
+        /* --- BIO SECTION --- */
+        .bio-section {
+            position: relative;
+            z-index: 10;
+            max-width: 800px;
+            margin: 20px 15px;
+            padding: 25px;
+            background: rgba(0, 0, 0, 0.85);
+            border-left: 5px solid var(--accent-orange);
+            line-height: 1.6;
+        }
+
+        @media (min-width: 768px) {
+            .bio-section { margin: 40px auto; padding: 35px; }
+        }
+
+        h2 { color: var(--accent-orange); text-transform: uppercase; font-size: 1.5rem; }
+
+        /* --- BOTÕES --- */
+        .btn-container { text-align: center; margin: 40px 15px; position: relative; z-index: 20; }
+        
+        .metal-btn {
+            display: inline-block;
+            padding: 18px 35px;
+            font-size: 1rem;
+            font-weight: bold;
+            color: #222;
+            text-transform: uppercase;
+            text-decoration: none;
+            letter-spacing: 1px;
+            background: var(--metal-silver);
+            border: 2px solid #555;
+            border-radius: 50px;
+            position: relative;
+            overflow: hidden;
+            transition: 0.3s;
+            box-shadow: 0 0 15px rgba(255,255,255,0.2);
+            animation: pulseBtn 2s infinite alternate;
+        }
+
+        .metal-btn.mini {
+            padding: 8px 20px;
+            font-size: 0.75rem;
+            margin-top: 15px;
+            animation: none;
+        }
+
+        @keyframes pulseBtn { from { transform: scale(1); } to { transform: scale(1.05); } }
+
+        /* --- FOOTER --- */
+        footer {
+            text-align: center;
+            padding: 40px 15px;
+            color: #777;
+            font-size: 0.85rem;
+            background: rgba(0,0,0,0.8);
+            position: relative;
+            z-index: 10;
+        }
+
+        .footer-credits {
+            margin-top: 20px;
+            font-size: 0.7rem;
+            color: #555;
+            text-transform: uppercase;
+        }
+    </style>
+</head>
+<body>
+
+    <audio id="bgAudio" loop>
+        <source src="audio.mp3" type="audio/mpeg">
+    </audio>
+
+    <div class="stage-lights">
+        <div class="light l-red"></div>
+        <div class="light l-blue"></div>
+        <div class="light l-green"></div>
+        <div class="light l-purple"></div>
+    </div>
+
+    <header>
+        <h1 class="metal-title">Metal Slug Rock Band</h1>
+        <p>ANANINDEUA - PA | DESDE 2005</p>
+    </header>
+
+    <div class="star-gallery">
+        <div class="star-item pos1"><img src="photo5.jpg" alt="Vocal"></div>
+        <div class="star-item pos2"><img src="photo7.jpg" alt="Guitars"></div>
+        <div class="star-item pos3"><img src="photo1.jpg" alt="Drums"></div>
+        <div class="star-item pos4"><img src="photo8.jpg" alt="Bass"></div>
+        <div class="star-item pos5"><img src="photo6.jpg" alt="Guitar 2"></div>
+        <div class="star-item pos-center"><img src="photo4.jpg" alt="Metal Slug Band"></div>
+    </div>
+
+    <div class="bio-section">
+        <h2>A Nossa Jornada: Do CAIC para o Mundo</h2>
+        <p>Tudo começou em 2005, nos corredores da Escola CAIC, no conjunto Julia Seffer. Éramos apenas 4 alunos do ensino médio Diego Gamarra, Victor Santos, Anderson Correia, Luiz Magaiver com camisas pretas e uma vontade inefável de fazer barulho.</p>
+        <p>Enquanto o mundo mudava lá fora, nós nos trancávamos para ensaiar, unidos pelo sonho de transformar nossas composições em realidade. O que nasceu em Ananindeua como um grito de liberdade juvenil, hoje ecoa como a força da Metal Slug Rock Band.</p>
+    </div>
+
+    <div class="btn-container">
+        <a href="https://www.youtube.com/@metalslugrockband" target="_blank" rel="noopener noreferrer" class="metal-btn">
+           Conheça o nosso canal
+        </a>
+    </div>
+
+    <footer>
+        <p>METAL SLUG ROCK BAND &copy; 2005 - Todos os direitos reservados.</p>
+        <p>Ananindeua - Pará - Brasil</p>
+        
+        <a href="https://indioinformatica.netlify.app/" target="_blank" rel="noopener noreferrer" class="metal-btn mini">
+            SAIBA MAIS
+        </a>
+        <div class="footer-credits">
+            Site Criado por INDIO INFORMÁTICA
+        </div>
+    </footer>
+
+    <script>
+        let audioStarted = false;
+        const audio = document.getElementById('bgAudio');
+
+        window.addEventListener('scroll', () => {
+            if (!audioStarted) {
+                audio.play().catch(error => {
+                    console.log("Autoplay bloqueado. O áudio precisa de interação manual.");
+                });
+                audioStarted = true;
+            }
+        });
+    </script>
+
+</body>
+</html>
